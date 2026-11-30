@@ -1,0 +1,40 @@
+===== (5.21) 的符号表达式 =====
+n=0: u_0^0 = 2                                    u_1^0 = 1
+n=1: u_0^1 = 0                                    u_1^1 = 0
+n=2: u_0^2 = 2                                    u_1^2 = 1
+n=3: u_0^3 = -2*lambda                            u_1^3 = 2*lambda
+n=4: u_0^4 = 8*lambda^2 + 2                       u_1^4 = 1 - 3*lambda^2
+n=5: u_0^5 = -2*lambda*(11*lambda^2 + 2)          u_1^5 = 4*lambda + 6*lambda^3
+n=6: u_0^6 = 24*lambda^2 + 56*lambda^4 + 2        u_1^6 = 1 - 18*lambda^4 - 9*lambda^2
+n=7: u_0^7 = -2*lambda*(44*lambda^2 + 74*lambda^4 + 3)  u_1^7 = 2*lambda*(12*lambda^2 + 26*lambda^4 + 3)
+n=8: u_0^8 = 48*lambda^2 + 280*lambda^4 + 400*lambda^6 + 2  u_1^8 = 1 - 90*lambda^4 - 135*lambda^6 - 18*lambda^2
+n=9: u_0^9 = -2*lambda*(110*lambda^2 + 444*lambda^4 + 535*lambda^6 + 4)  u_1^9 = 2*lambda*(30*lambda^2 + 156*lambda^4 + 175*lambda^6 + 4)
+n=10: u_0^10 = 80*lambda^2 + 840*lambda^4 + 2800*lambda^6 + 2840*lambda^8 + 2  u_1^10 = 1 - 270*lambda^4 - 945*lambda^6 - 942*lambda^8 - 30*lambda^2
+n=11: u_0^11 = -2*lambda*(220*lambda^2 + 1554*lambda^4 + 4280*lambda^6 + 3782*lambda^8 + 5)  u_1^11 = 2*lambda*(60*lambda^2 + 546*lambda^4 + 1400*lambda^6 + 1270*lambda^8 + 5)
+n=12: u_0^12 = 120*lambda^2 + 1960*lambda^4 + 11200*lambda^6 + 25560*lambda^8 + 20208*lambda^10 + 2  u_1^12 = 1 - 630*lambda^4 - 3780*lambda^6 - 8478*lambda^8 - 6750*lambda^10 - 45*lambda^2
+n=13: u_0^13 = -2*lambda*(385*lambda^2 + 4144*lambda^4 + 19260*lambda^6 + 37820*lambda^8 + 26958*lambda^10 + 6)  u_1^13 = 2*lambda*(105*lambda^2 + 1456*lambda^4 + 6300*lambda^6 + 12700*lambda^8 + 8958*lambda^10 + 6)
+n=14: u_0^14 = 168*lambda^2 + 3920*lambda^4 + 33600*lambda^6 + 127800*lambda^8 + 222288*lambda^10 + 143664*lambda^12 + 2  u_1^14 = 1 - 1260*lambda^4 - 11340*lambda^6 - 42390*lambda^8 - 74250*lambda^10 - 47844*lambda^12 - 63*lambda^2
+n=15: u_0^15 = -2*lambda*(616*lambda^2 + 9324*lambda^4 + 64200*lambda^6 + 208010*lambda^8 + 323496*lambda^10 + 191508*lambda^12 + 7)  u_1^15 = 2*lambda*(168*lambda^2 + 3276*lambda^4 + 21000*lambda^6 + 69850*lambda^8 + 107496*lambda^10 + 63924*lambda^12 + 7)
+n=16: u_0^16 = 224*lambda^2 + 7056*lambda^4 + 84000*lambda^6 + 468600*lambda^8 + 1333728*lambda^10 + 1867632*lambda^12 + 1021728*lambda^14 + 2  u_1^16 = 1 - 2268*lambda^4 - 28350*lambda^6 - 155430*lambda^8 - 445500*lambda^10 - 621972*lambda^12 - 340719*lambda^14 - 84*lambda^2
+n=17: u_0^17 = -2*lambda*(924*lambda^2 + 18648*lambda^4 + 176550*lambda^6 + 832040*lambda^8 + 2102724*lambda^10 + 2681112*lambda^12 + 1362447*lambda^14 + 8)  u_1^17 = 2*lambda*(252*lambda^2 + 6552*lambda^4 + 57750*lambda^6 + 279400*lambda^8 + 698724*lambda^10 + 894936*lambda^12 + 453863*lambda^14 + 8)
+n=18: u_0^18 = 288*lambda^2 + 11760*lambda^4 + 184800*lambda^6 + 1405800*lambda^8 + 5779488*lambda^10 + 13073424*lambda^12 + 15325920*lambda^14 + 7265240*lambda^16 + 2  u_1^18 = 1 - 3780*lambda^4 - 62370*lambda^6 - 466290*lambda^8 - 1930500*lambda^10 - 4353804*lambda^12 - 5110785*lambda^14 - 2421270*lambda^16 - 108*lambda^2
+n=19: u_0^19 = -2*lambda*(1320*lambda^2 + 34188*lambda^4 + 423720*lambda^6 + 2704130*lambda^8 + 9812712*lambda^10 + 20108340*lambda^12 + 21799152*lambda^14 + 9686510*lambda^16 + 9)  u_1^19 = 2*lambda*(360*lambda^2 + 12012*lambda^4 + 138600*lambda^6 + 908050*lambda^8 + 3260712*lambda^10 + 6712020*lambda^12 + 7261808*lambda^14 + 3229790*lambda^16 + 9)
+n=20: u_0^20 = 360*lambda^2 + 18480*lambda^4 + 369600*lambda^6 + 3655080*lambda^8 + 20228208*lambda^10 + 65367120*lambda^12 + 122607360*lambda^14 + 123509080*lambda^16 + 51665200*lambda^18 + 2  u_1^20 = 1 - 5940*lambda^4 - 124740*lambda^6 - 1212354*lambda^8 - 6756750*lambda^10 - 21769020*lambda^12 - 40886280*lambda^14 - 41161590*lambda^16 - 17223354*lambda^18 - 135*lambda^2
+
+===== (5.21) 范数增长 (lambda=0.5, h=0.1) =====
+  n	||u^n||_h		比值
+  0	3.162278e-01	---
+  5	5.806112e-01	1.5398
+ 10	1.372244e+00	1.0609
+ 15	9.960292e+00	1.5454
+ 20	6.879919e+01	1.4692
+ 25	4.889366e+02	1.4807
+ 30	3.462796e+03	1.4792
+ 35	2.453681e+04	1.4794
+ 40	1.738515e+05	1.4794
+ 45	1.231808e+06	1.4794
+ 50	8.727850e+06	1.4794
+ 55	6.184028e+07	1.4794
+ 60	4.381629e+08	1.4794
+
+理论指数增长率 |mu_-| = 1.8685

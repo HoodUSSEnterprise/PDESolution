@@ -1,0 +1,70 @@
+===== u_1^n 的符号表达式 =====
+u_1^0 = 1
+u_1^1 = 0
+u_1^2 = 1
+u_1^3 = 2*lambda
+u_1^4 = 2*lambda^2 + 1
+u_1^5 = 4*lambda
+u_1^6 = 6*lambda^2 - 2*lambda^4 + 1
+u_1^7 = 6*lambda
+u_1^8 = 12*lambda^2 - 10*lambda^4 + 4*lambda^6 + 1
+u_1^9 = 8*lambda
+u_1^10 = 20*lambda^2 - 30*lambda^4 + 28*lambda^6 - 10*lambda^8 + 1
+u_1^11 = 10*lambda
+u_1^12 = 30*lambda^2 - 70*lambda^4 + 112*lambda^6 - 90*lambda^8 + 28*lambda^10 + 1
+u_1^13 = 12*lambda
+u_1^14 = 42*lambda^2 - 140*lambda^4 + 336*lambda^6 - 450*lambda^8 + 308*lambda^10 - 84*lambda^12 + 1
+u_1^15 = 14*lambda
+u_1^16 = 56*lambda^2 - 252*lambda^4 + 840*lambda^6 - 1650*lambda^8 + 1848*lambda^10 - 1092*lambda^12 + 264*lambda^14 + 1
+u_1^17 = 16*lambda
+u_1^18 = 72*lambda^2 - 420*lambda^4 + 1848*lambda^6 - 4950*lambda^8 + 8008*lambda^10 - 7644*lambda^12 + 3960*lambda^14 - 858*lambda^16 + 1
+u_1^19 = 18*lambda
+u_1^20 = 90*lambda^2 - 660*lambda^4 + 3696*lambda^6 - 12870*lambda^8 + 28028*lambda^10 - 38220*lambda^12 + 31680*lambda^14 - 14586*lambda^16 + 2860*lambda^18 + 1
+
+===== 验证 u_1^{2m+1} = 2m*lambda =====
+m=0: u_1^1 = 0                     2*0*lambda = 0
+m=1: u_1^3 = 2*lambda              2*1*lambda = 2*lambda
+m=2: u_1^5 = 4*lambda              2*2*lambda = 4*lambda
+m=3: u_1^7 = 6*lambda              2*3*lambda = 6*lambda
+m=4: u_1^9 = 8*lambda              2*4*lambda = 8*lambda
+m=5: u_1^11 = 10*lambda             2*5*lambda = 10*lambda
+m=6: u_1^13 = 12*lambda             2*6*lambda = 12*lambda
+m=7: u_1^15 = 14*lambda             2*7*lambda = 14*lambda
+m=8: u_1^17 = 16*lambda             2*8*lambda = 16*lambda
+m=9: u_1^19 = 18*lambda             2*9*lambda = 18*lambda
+
+===== 验证 u_1^{2m} - u_2^{2m} = 1 =====
+m=1: u_1^2 - u_2^2 = 1
+m=2: u_1^4 - u_2^4 = 1
+m=3: u_1^6 - u_2^6 = 1
+m=4: u_1^8 - u_2^8 = 1
+m=5: u_1^10 - u_2^10 = 1
+m=6: u_1^12 - u_2^12 = 1
+m=7: u_1^14 - u_2^14 = 1
+m=8: u_1^16 - u_2^16 = 1
+m=9: u_1^18 - u_2^18 = 1
+m=10: u_1^20 - u_2^20 = 1
+
+===== 离散范数 ||u^n||_h (lambda=0.5, h=0.1) =====
+n	||u^n||_h	||u^n||_h / n
+0	0.316228	---
+1	0.000000	0.000000
+2	0.316228	0.158114
+3	0.353553	0.117851
+4	0.506211	0.126553
+5	0.731010	0.146202
+6	0.900738	0.150123
+7	1.172354	0.167479
+8	1.425613	0.178202
+9	1.705997	0.189555
+10	2.022580	0.202258
+11	2.325734	0.211430
+12	2.669757	0.222480
+13	3.008379	0.231414
+14	3.365199	0.240371
+15	3.737766	0.249184
+16	4.111443	0.256965
+17	4.509953	0.265291
+18	4.909217	0.272734
+19	5.327314	0.280385
+20	5.755712	0.287786
